@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['black_cat', 'orange_cat', 'white_cat']
+
+roboflow:
+  workspace: shahidas-workspace-p5hay
+  project: cat-color-detection-ufrpk
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/shahidas-workspace-p5hay/cat-color-detection-ufrpk/1
