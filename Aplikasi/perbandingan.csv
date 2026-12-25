@@ -1,0 +1,3 @@
+model,precision,recall,mAP50,mAP50-95
+YOLOv8n,0.855,0.966,0.961,0.757
+YOLOv8s,0.832,0.985,0.969,0.717
