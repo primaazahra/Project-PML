@@ -23,4 +23,4 @@ Tombol di jendela deteksi: `h`/`o`/`p` mencatat hasil uji (warna asli hitam/oran
 
 ## Penggunaan alat bantu AI
 
-Claude (Anthropic) digunakan untuk membantu penulisan kode aplikasi, pengujian, dan notebook training.
+Claude (Anthropic) digunakan sebagai alat bantu dalam proses debugging, perapian struktur kode, serta penyusunan kerangka awal dokumentasi. Seluruh pengumpulan data, pelatihan model, pengujian, dan analisis hasil dilakukan serta diverifikasi secara mandiri oleh tim.
